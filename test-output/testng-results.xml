@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-06T15:53:02 IST" name="Default suite" finished-at="2026-01-06T15:53:09 IST" duration-ms="6610">
+    <groups>
+    </groups>
+    <test started-at="2026-01-06T15:53:02 IST" name="Default test" finished-at="2026-01-06T15:53:09 IST" duration-ms="6610">
+      <class name="com.ibm.climate.RestAssured1">
+        <test-method signature="f()[pri:0, instance:com.ibm.climate.RestAssured1@72967906]" started-at="2026-01-06T15:53:02 IST" name="f" finished-at="2026-01-06T15:53:07 IST" duration-ms="4739" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+        <test-method signature="g()[pri:0, instance:com.ibm.climate.RestAssured1@72967906]" started-at="2026-01-06T15:53:07 IST" name="g" finished-at="2026-01-06T15:53:08 IST" duration-ms="768" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- g -->
+        <test-method signature="post()[pri:0, instance:com.ibm.climate.RestAssured1@72967906]" started-at="2026-01-06T15:53:08 IST" name="post" finished-at="2026-01-06T15:53:08 IST" depends-on-methods="com.ibm.climate.RestAssured1.g" duration-ms="730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- post -->
+        <test-method signature="get()[pri:0, instance:com.ibm.climate.RestAssured1@72967906]" started-at="2026-01-06T15:53:08 IST" name="get" finished-at="2026-01-06T15:53:08 IST" depends-on-methods="com.ibm.climate.RestAssured1.post" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- get -->
+        <test-method signature="patch()[pri:0, instance:com.ibm.climate.RestAssured1@72967906]" started-at="2026-01-06T15:53:08 IST" name="patch" finished-at="2026-01-06T15:53:09 IST" depends-on-methods="com.ibm.climate.RestAssured1.get" duration-ms="99" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- patch -->
+        <test-method signature="put()[pri:0, instance:com.ibm.climate.RestAssured1@72967906]" started-at="2026-01-06T15:53:09 IST" name="put" finished-at="2026-01-06T15:53:09 IST" depends-on-methods="com.ibm.climate.RestAssured1.patch" duration-ms="67" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- put -->
+        <test-method signature="delete()[pri:0, instance:com.ibm.climate.RestAssured1@72967906]" started-at="2026-01-06T15:53:09 IST" name="delete" finished-at="2026-01-06T15:53:09 IST" depends-on-methods="com.ibm.climate.RestAssured1.put" duration-ms="57" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- delete -->
+      </class> <!-- com.ibm.climate.RestAssured1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
